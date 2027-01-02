@@ -6,6 +6,8 @@ Türkçe, telefon öncelikli mutfak defteri: tarif maliyeti, market fiyat geçmi
 - Roller: ekip her şeyi değiştirir; misafir görür, not, puan ve logo oyu bırakır.
 - Silme önce çöp kutusuna (`del` alanı). Fiyat geçmişi alışveriş satırlarından ve `prices` kayıtlarından türetilir.
 - Eksik fiyat veya ölçü sessizce sıfır sayılmaz, "Maliyet eksik" diye gösterilir. Tahmini ölçüler `est` listesindedir.
+- Alışveriş satırında `cat` türdür: `Gıda`, `Ambalaj ve malzeme` (ekranda Ambalaj), `Diğer`. Gıda grubu malzemenin `cat` alanından veya ürün adından bulunur (`ingG`, `guess`), malzemesiz satırda elle seçilen grup `grp` alanındadır. Ödemeler sekmesi `pay` alanından türetilir.
+- Fiş okuma Firebase AI Logic (Gemini, ücretsiz) ile yapılır: `src/baglanti.mjs` içinde `FIS_SITE` boşken düğmeler görünmez. Grup adları iki dosyada aynı olmalı. Okunan fiş yalnızca formu doldurur, kaydı ekip onaylar.
 - Logo geçici. Kararı ekip birlikte verecek. Renkler: pancar #7d1140, balkabağı #f8b62d.
 - Bu depo herkese açıktır: müşteri adı, sipariş, fiyat, e-posta, şifre veya yedek dosyası EKLEME.
 - Değişiklikten sonra 375 px genişlikte ve koyu temada kontrol et. Alan adlarını ve kayıt biçimini bozma.
