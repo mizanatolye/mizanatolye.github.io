@@ -20,7 +20,7 @@ const downloads={async save({filename,data}){const u=URL.createObjectURL(data),a
 let open;const ready=new Promise(r=>open=r);
 window.mizan={mail:'',photo:assets.photo,out:async()=>{await signOut(auth);location.reload()}};
 /* Fiş okuma (Firebase AI Logic). FIS_SITE reCAPTCHA site anahtarıdır, gizli değildir. Boşken fiş düğmeleri görünmez. */
-const FIS_SITE=typeof TEST_FIS!=='undefined'?TEST_FIS:'';
+const FIS_SITE=typeof TEST_FIS!=='undefined'?TEST_FIS:'6LcL9FYuAAAAAPVQLSG359PL5780SYYt2yya7Q1T';
 const FIS_MODEL=['gemini-3.8-flash','gemini-3.5-flash-lite'],N={type:'number'},T={type:'string'};
 const FIS_TUR=['Gıda','Ambalaj ve malzeme','Diğer'],FIS_BIRIM=['g','kg','ml','L','adet','bağ'],FIS_GRUP=['Atıştırmalık ve içecek','Bakliyat ve tahıllar','Baharatlar','Et ve balık','Konserve ve turşu','Kuruyemişler','Meyveler','Sebzeler','Süt ürünleri ve yumurta','Un, şeker ve kuru gıda','Yağ ve soslar','Diğer gıda'];
 const FIS_SEMA={type:'object',properties:{market:T,tarih:T,toplam:N,urunler:{type:'array',items:{type:'object',properties:{ad:T,tur:{type:'string',enum:FIS_TUR},grup:{type:'string',enum:FIS_GRUP},malzeme:{type:'integer'},paket:N,birim:{type:'string',enum:FIS_BIRIM},adet:N,tutar:N},required:['ad','tur','grup','malzeme','paket','birim','adet','tutar']}}},required:['market','tarih','toplam','urunler']};
